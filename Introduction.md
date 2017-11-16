@@ -1,0 +1,1 @@
+Roulette is a gambling game in which a ball is dropped onto a revolving wheel ( roulette wheel ) with numbered compartments.
